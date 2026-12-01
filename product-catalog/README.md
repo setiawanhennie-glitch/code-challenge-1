@@ -1,16 +1,76 @@
-# React + Vite
+# Product Catalog
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive product catalog built with React and Vite. Browse sample products and narrow the catalog by category, subcategory, and brand.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Browse products with their prices.
+- Filter products by category, subcategory, and brand.
+- Use the breadcrumb to see the active filter path.
+- Share or reload a filtered view using its URL query parameters.
+- Reset filters to return to the full catalog.
 
-## React Compiler
+## Tech stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- React Router
+- Tailwind CSS
 
-## Expanding the ESLint configuration
+## Getting started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Run these commands from the `product-catalog` directory:
+
+```bash
+npm install
+npm run dev
+```
+
+Open the local URL printed by Vite in your browser.
+
+## Available scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Create a production build in `dist/` |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Run ESLint |
+
+## Project structure
+
+```text
+src/
+├── components/     # Breadcrumb, filter controls, and product grid
+├── data/           # Sample catalog data and loader
+├── pages/          # Catalog page
+├── App.jsx         # Router configuration
+└── main.jsx        # React entry point
+```
+
+The catalog currently uses local sample data in `src/data/dummyData.js`.
+
+## Screenshots and image documentation
+
+The documentation of the application is shown as follow:
+
+### Initial State
+In the initial state, only the Main Category dropdown is enabled.
+
+![Initial State](./public/initial_state.png)
+
+### Category Selected
+When Category dropdown is selected, Sub-Category dropdown becomes enabled and populated.
+
+![Category Selected](./public/category_selected.png)
+
+### Sub-Category Selected
+When Sub-Category dropdown is selected, Brand dropdown becomes enabled and populated.
+
+![Subcategory Selected](./public/sub_category_selected.png)
+
+### Brand Selected
+Product list and breadcrumb update based on full filter selection.
+
+![Brand Selected](./public/brand_selected.png)
+

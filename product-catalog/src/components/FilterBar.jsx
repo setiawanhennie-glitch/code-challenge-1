@@ -70,7 +70,7 @@ export default function FilterBar({ data, searchParams, setSearchParams }) {
           name="brand" 
           value={brand} 
           onChange={(e) => handleChange('brand', e.target.value)}
-          disabled={!subcategory} // Initial state constraint
+          disabled={!subcategory} 
           className="mt-1 border rounded p-2 disabled:bg-gray-100"
         >
           <option value="">All Brands</option>

@@ -7,7 +7,7 @@ export default function Breadcrumb({ category, subcategory, brand, data }) {
     <nav className="product-breadcrumb mb-4 text-sm text-gray-600" aria-label="breadcrumb">
       <ol className="list-none p-0 inline-flex">
         <li className="flex items-center">
-          <span>Home</span>
+          <span>Product Catalog</span>
         </li>
         {catName && <li className="flex items-center mx-2">/ <span className="mx-2">{catName}</span></li>}
         {subName && <li className="flex items-center mx-2">/ <span className="mx-2">{subName}</span></li>}

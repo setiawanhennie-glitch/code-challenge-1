@@ -57,20 +57,20 @@ The documentation of the application is shown as follow:
 ### Initial State
 In the initial state, only the Main Category dropdown is enabled.
 
-![Initial State](./public/initial_state.png)
+![Initial State](/product-catalog/public/initial_state.png)
 
 ### Category Selected
 When Category dropdown is selected, Sub-Category dropdown becomes enabled and populated.
 
-![Category Selected](./public/category_selected.png)
+![Category Selected](/product-catalog/public/category_selected.png)
 
 ### Sub-Category Selected
 When Sub-Category dropdown is selected, Brand dropdown becomes enabled and populated.
 
-![Subcategory Selected](./public/sub_category_selected.png)
+![Subcategory Selected](/product-catalog/public/sub_category_selected.png)
 
 ### Brand Selected
 Product list and breadcrumb update based on full filter selection.
 
-![Brand Selected](./public/brand_selected.png)
+![Brand Selected](/product-catalog/public/brand_selected.png)
 
